@@ -1,0 +1,94 @@
+:root {
+  --primary-blue: #2B88FF;
+  --light-bg: #F4F9FF;
+  --white: #FFFFFF;
+  --text-dark: #1A1A1A;
+  --text-gray: #666666;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--white);
+  color: var(--text-dark);
+}
+
+.text-blue {
+  color: var(--primary-blue);
+}
+
+.btn-primary {
+  background-color: var(--primary-blue);
+  color: var(--white);
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: #1a75eb;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--primary-blue);
+  border: 1px solid var(--primary-blue);
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all 0.2s;
+}
+
+.btn-outline:hover {
+  background-color: #f0f7ff;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 40px 20px 60px;
+  }
+  
+  .hero h1 {
+    font-size: 2.2rem !important;
+  }
+
+  .hero p {
+    font-size: 0.95rem !important;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .services-section, 
+  .packages-section, 
+  .budget-section, 
+  .carousel-section, 
+  .portfolio-section {
+    padding: 50px 20px !important;
+  }
+
+  .section-header h2,
+  .budget-header h2,
+  .portfolio-header h2 {
+    font-size: 1.8rem !important;
+  }
+
+  .package-card.popular {
+    transform: none !important; 
+    border-width: 1px !important;
+  }
+}

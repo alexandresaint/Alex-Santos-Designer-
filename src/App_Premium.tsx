@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef, useMemo } from 'react';
 import { Heart, Eye, Sparkles, Zap, Crown, X, Menu } from 'lucide-react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 type Projeto = {
   id: number;
@@ -612,6 +613,8 @@ export default function App() {
         </Routes>
 
         <Footer />
+
+        <SpeedInsights />
 
 <style>{`
   /* 1. Reset Total - Ocupar a tela toda sem medo */

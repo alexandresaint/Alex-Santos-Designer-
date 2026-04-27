@@ -8,6 +8,7 @@ import Packages from './components/Packages';
 import BudgetForm from './components/BudgetForm';
 import Footer from './components/Footer';
 import { Analytics } from "@vercel/analytics/react";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 // import Testimonials from './components/Testimonials';
 
 export default function App() {
@@ -24,6 +25,7 @@ export default function App() {
       <BudgetForm />
       <Footer />
       <Analytics />
+      <SpeedInsights />
     </div>
   );
 }
